@@ -51,6 +51,13 @@ Apply these rules here and under `code/` unless local guidance is stricter.
   and publishing. Commit `uv.lock` for reproducible projects.
 - Prefer the smallest clear change that fixes the root cause. Avoid speculative
   abstractions, compatibility layers, dependencies, and fallbacks.
+- Before proposing or building an internal tool, state the result the user needs.
+  Check whether a product the team already uses can provide that result.
+  Start with the products where the work begins or ends. Check the current
+  vendor documentation. When you have access, check the relevant employee
+  and administrator views. Tell the user what each product can do, what still
+  needs custom work, and what you could not verify. If an existing product
+  meets the need, recommend it before writing code.
 - Test behavior and contracts, not incidental markup, CSS, or implementation
   details. Run relevant tests, linting, type checks, and builds before committing.
   Report anything not run.
